@@ -36,3 +36,7 @@ Built using reproducible workflows in VS Code with `pandas`, `numpy`, `matplotli
 - Incorporating real-world open health and environmental datasets
 - Adding SQL (`sqlite3` / DuckDB) querying workflows alongside `pandas`
 - Building lightweight interactive dashboards (e.g., Streamlit) for selected scoring and risk models
+
+### **Project 11 — Nutrient & Mineral Bioavailability Explorer:**
+
+Relational SQLite schema (`nutrients`, `nutrient_interactions`, `foods`, `food_nutrients`), self-join SQL audit queries, EDA notebook, and a Streamlit pairing explorer covering 8 target nutrients (6 enhancers, 7 inhibitors) with evidence-cited meal-timing guidance.
