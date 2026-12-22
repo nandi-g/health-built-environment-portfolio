@@ -1,0 +1,14 @@
+# Python, Jupyter, and SQLite
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+*.sqlite
+
+# Local Data Privacy
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.db
+data/processed/*.sqlite
