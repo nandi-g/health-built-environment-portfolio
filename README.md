@@ -1,6 +1,6 @@
 # Health Informatics & Healthy Built-Environment Portfolio
 
-A 10-project Python portfolio exploring how **nutrition and recovery habits**, **indoor environments (lighting, acoustics, scent, air quality, and spatial redesign)**, and **healthcare access friction** relate to human wellbeing and operational outcomes.
+A Python portfolio exploring how **nutrition and recovery habits**, **indoor environments (lighting, acoustics, scent, air quality, and spatial redesign)**, and **healthcare access friction** relate to human wellbeing and operational outcomes.
 
 Built using reproducible workflows in VS Code with `pandas`, `numpy`, `matplotlib`, `seaborn`, and `scikit-learn`, emphasizing data quality auditing, relational joins, composite/lagged feature engineering, clear visualizations, and concise documentation.
 
