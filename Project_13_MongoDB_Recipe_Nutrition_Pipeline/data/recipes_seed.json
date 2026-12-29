@@ -1,0 +1,53 @@
+[
+  {
+    "recipe_id": "rec_lentil_citrus_bowl",
+    "title": "Lentil, Greens & Citrus Bowl",
+    "servings": 2,
+    "prep_minutes": 25,
+    "dietary_tags": ["plant-forward", "high-fiber"],
+    "timing_window": "midday",
+    "ingredients": [
+      {"name": "dried lentils", "qty": 150, "unit": "g", "role": "non_heme_iron"},
+      {"name": "lemon juice", "qty": 30, "unit": "ml", "role": "enhancer_vitamin_c"},
+      {"name": "olive oil", "qty": 15, "unit": "ml", "role": "lipid_support"}
+    ],
+    "pairing_flags": {
+      "caffeinated_beverage_paired": false,
+      "notes": ["Keep tea/coffee 60-90 min away for iron uptake."]
+    }
+  },
+  {
+    "recipe_id": "rec_oats_latte_bowl",
+    "title": "Rolled Oats & Morning Latte",
+    "servings": 1,
+    "prep_minutes": 10,
+    "dietary_tags": ["quick-morning"],
+    "timing_window": "morning",
+    "ingredients": [
+      {"name": "rolled oats", "qty": 80, "unit": "g", "role": "phytate_grain"},
+      {"name": "espresso", "qty": 60, "unit": "ml", "role": "caffeine_source"},
+      {"name": "walnuts", "qty": 20, "unit": "g", "role": "lipid_support"}
+    ],
+    "pairing_flags": {
+      "caffeinated_beverage_paired": true,
+      "notes": ["Caffeine paired directly with non-heme/phytate breakfast."]
+    }
+  },
+  {
+    "recipe_id": "rec_sardine_avocado_toast",
+    "title": "Sardine & Avocado Sourdough Toast",
+    "servings": 1,
+    "prep_minutes": 10,
+    "dietary_tags": ["omega-3", "high-protein"],
+    "timing_window": "late_morning",
+    "ingredients": [
+      {"name": "canned sardines", "qty": 120, "unit": "g", "role": "calcium_vitamin_d"},
+      {"name": "avocado", "qty": 75, "unit": "g", "role": "lipid_support"},
+      {"name": "sourdough bread", "qty": 70, "unit": "g", "role": "fermented_grain"}
+    ],
+    "pairing_flags": {
+      "caffeinated_beverage_paired": false,
+      "notes": ["Fermentation reduces phytate load relative to unfermented grain."]
+    }
+  }
+]

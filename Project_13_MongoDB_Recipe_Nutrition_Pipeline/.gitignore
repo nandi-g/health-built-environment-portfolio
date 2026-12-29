@@ -1,0 +1,6 @@
+# Data Privacy
+__pycache__/
+venv/
+.venv/
+*.py[cod]
+data/exports/*.json
