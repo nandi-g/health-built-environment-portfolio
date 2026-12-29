@@ -15,7 +15,7 @@ Project_13_MongoDB_Recipe_Nutrition_Pipeline/
 ├── query_pipeline.py         # $addFields/$project aggregation & local fallback
 └── data/
     └── recipes_seed.json     # Curated starter recipe & pairing documents
-text```
+```
 
 ## How to Run Locally
 1. **Dry-run mode (no MongoDB server needed):**
