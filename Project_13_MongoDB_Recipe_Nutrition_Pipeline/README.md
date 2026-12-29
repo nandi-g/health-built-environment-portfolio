@@ -14,7 +14,7 @@ Project_13_MongoDB_Recipe_Nutrition_Pipeline/
 ├── seed_recipes.py           # Bulk upsert to MongoDB or local dry-run validation
 ├── query_pipeline.py         # $addFields/$project aggregation & local fallback
 └── data/
-    └── recipes_seed.json     # Curated starter recipe & pairing documents
+    └── recipes_seed.json     # Curated starter recipe & pairing documents```
 
 ## How to Run Locally
 1. **Dry-run mode (no MongoDB server needed):**
