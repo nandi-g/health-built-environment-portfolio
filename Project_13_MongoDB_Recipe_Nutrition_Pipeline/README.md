@@ -23,7 +23,9 @@ Project_13_MongoDB_Recipe_Nutrition_Pipeline/
   **Bash**
   
   python seed_recipes.py
+  
   python query_pipeline.py
+
   
   This validates the 3 starter documents via `Pydantic` and executes the equivalent pairing-conflict check locally.
 
