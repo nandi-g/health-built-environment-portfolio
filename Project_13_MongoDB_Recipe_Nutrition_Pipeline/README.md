@@ -19,11 +19,11 @@ Project_13_MongoDB_Recipe_Nutrition_Pipeline/
 
 ## How to Run Locally
 1. **Dry-run mode (no MongoDB server needed):**
+   
   **Bash**
   python seed_recipes.py
   python query_pipeline.py
-  
-This validates the 3 starter documents via `Pydantic` and executes the equivalent pairing-conflict check locally.
+  This validates the 3 starter documents via `Pydantic` and executes the equivalent pairing-conflict check locally.
 
 2. **Optional live MongoDB mode:**
 Set 'MONGODB_URI` in your environment (make sure to keep your credential out of Git) and re-run the same two commands to upsert into `health_portfolio.recipes` with a unique index on `recipe_id` and run the native `$addFields/$project` aggregation pipeline.
