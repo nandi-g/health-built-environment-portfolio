@@ -39,8 +39,12 @@ Built using reproducible workflows in VS Code with `pandas`, `numpy`, `matplotli
 
 * ### **Project 11 — Nutrient & Mineral Bioavailability Explorer:**
 
-Relational SQLite schema (`nutrients`, `nutrient_interactions`, `foods`, `food_nutrients`), self-join SQL audit queries, EDA notebook, and a Streamlit pairing explorer covering 8 target nutrients (6 enhancers, 7 inhibitors) with evidence-cited meal-timing guidance.
+  Relational SQLite schema (`nutrients`, `nutrient_interactions`, `foods`, `food_nutrients`), self-join SQL audit queries, EDA notebook, and a Streamlit pairing explorer covering 8 target nutrients (6 enhancers, 7 inhibitors) with evidence-cited meal-timing guidance.
 
 * ### **Project 12 — Micronutrient Pathways, Cognitive Energy & Focus Explorer:**
 
-Relational SQLite schema (`nutrients`, `pathway_links`, `meal_profiles`), SQL audit queries, verification notebook, and a two-tab Streamlit explorer mapping 10 nutrients across 4 pathways (9 established links, 3 moderate/exploratory) and 6 meal scenarios with glycemic dip and caffeine cutoff flags—framed strictly as non-clinical, educational analysis.
+  Relational SQLite schema (`nutrients`, `pathway_links`, `meal_profiles`), SQL audit queries, verification notebook, and a two-tab Streamlit explorer mapping 10 nutrients across 4 pathways (9 established links, 3 moderate/exploratory) and 6 meal scenarios with glycemic dip and caffeine cutoff flags—framed strictly as non-clinical, educational analysis.
+
+* ### **Project 13 — Unstructured Recipe & Pairing Pipeline (Pydantic, Python, MongoDB):**
+
+  Schema-validated document pipeline modeling nested recipe ingredients, timing windows, and caffeine/non-heme-iron/phytate pairing flags. Supports optional live MongoDB bulk upserts and `$addFields`/`$project` aggregation when `MONGODB_URI` is set, with a deterministic local dry-run fallback (educational/non-clinical framing).
